@@ -1,0 +1,9 @@
+.venv/
+.venv_mineru/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+*.log
+data/output/
