@@ -6,4 +6,7 @@ __pycache__/
 dist/
 build/
 *.log
+.DS_Store
 data/output/
+data/inbox/
+data/.processed.json
